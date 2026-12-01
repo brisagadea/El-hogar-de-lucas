@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El hogar de Lucas | Rescate y adopción de gatos</title>
+  <meta name="description" content="Rescatamos, rehabilitamos y damos en adopción gatos. Conocé sus historias, adoptá o colaborá.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="header o-header">
+    <a class="header__logo" href="#inicio">
+      <img class="header__logo-img c-img" src="img/logo.png" alt="" width="40" height="40">
+      <span class="solo-lector">El hogar de Lucas, inicio</span>
+    </a>
+    <nav class="header__nav" aria-label="Navegación principal">
+      <ul class="header__lista">
+        <li><a class="header__enlace" href="#inicio">Inicio</a></li>
+        <li><a class="header__enlace" href="#adopciones">Adopciones</a></li>
+        <li><a class="header__enlace" href="#historias">Historias de amor</a></li>
+        <li><a class="header__enlace" href="#ayuda">Cómo ayudar</a></li>
+        <li><a class="header__enlace" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero o-hero" id="inicio" aria-labelledby="hero-titulo">
+    <div class="hero__contenido">
+      <h1 class="hero__titulo" id="hero-titulo">El hogar de Lucas</h1>
+      <p class="hero__descripcion">Soy Lucas, rescatista independiente de Rosario. Hoy cuido a más de 200 animales entre gatos, perros y animales de granja. Adoptá desde cualquier parte de Argentina.</p>
+      <p class="hero__acciones">
+        <a class="hero__cta c-btn" href="#adopciones">Adoptar</a>
+        <a class="hero__cta c-btn c-btn--claro" href="#ayuda">Cómo ayudar</a>
+      </p>
+    </div>
+    <figure class="hero__figura">
+      <img class="hero__imagen c-img" src="img/hero.png" alt="Lucas sonriendo con un gato sobre el hombro" width="640" height="400">
+    </figure>
+  </section>
+
+  <main id="contenido">
+    <section class="adopciones" id="adopciones" aria-labelledby="adopciones-titulo">
+      <header class="seccion__encabezado">
+        <h2 class="seccion__titulo" id="adopciones-titulo">Adopciones</h2>
+        <p class="seccion__subtitulo">Conocé a los gatitos que esperan encontrar una familia.</p>
+      </header>
+      <div class="adopciones__grid o-content-grid" role="region" aria-label="Gatos en adopción" tabindex="0">
+        <div class="tarjeta-articulo">
+          <article class="tarjeta-articulo__cuerpo m-card-animal">
+            <img class="tarjeta-articulo__imagen c-img" src="img/gatos/simon.png" alt="Simón, gato naranja" width="320" height="240" loading="lazy">
+            <div class="tarjeta-articulo__contenido">
+              <div class="tarjeta-articulo__cabecera">
+                <h3 class="tarjeta-articulo__titulo">Simón</h3>
+                <span class="tarjeta-articulo__estado c-badge">Disponible</span>
+              </div>
+              <p class="tarjeta-articulo__edad">🐾 3 años</p>
+              <p class="tarjeta-articulo__descripcion">Cariñoso, juguetón, se lleva bien con otros gatos. Está buscando familia.</p>
+              <a class="tarjeta-articulo__boton c-btn" href="https://wa.me/5493415698354?text=Hola!%20Quiero%20adoptar%20a%20Sim%C3%B3n" target="_blank" rel="noopener noreferrer">Adoptar</a>
+            </div>
+          </article>
+        </div>
+        <div class="tarjeta-articulo">
+          <article class="tarjeta-articulo__cuerpo m-card-animal">
+            <img class="tarjeta-articulo__imagen c-img" src="img/gatos/luna.png" alt="Luna, gata blanca y negra" width="320" height="240" loading="lazy">
+            <div class="tarjeta-articulo__contenido">
+              <div class="tarjeta-articulo__cabecera">
+                <h3 class="tarjeta-articulo__titulo">Luna</h3>
+                <span class="tarjeta-articulo__estado tarjeta-articulo__estado--transito c-badge">En tránsito</span>
+              </div>
+              <p class="tarjeta-articulo__edad">🐾 1 año</p>
+              <p class="tarjeta-articulo__descripcion">La gata más tranquila y tierna del hogar. Está buscando familia.</p>
+              <a class="tarjeta-articulo__boton c-btn" href="https://wa.me/5493415698354?text=Hola!%20Quiero%20adoptar%20a%20Luna" target="_blank" rel="noopener noreferrer">Adoptar</a>
+            </div>
+          </article>
+        </div>
+        <div class="tarjeta-articulo tarjeta-articulo--adoptado">
+          <article class="tarjeta-articulo__cuerpo m-card-animal">
+            <img class="tarjeta-articulo__imagen c-img" src="img/gatos/leon2.png" alt="León, gato atigrado" width="320" height="240" loading="lazy">
+            <div class="tarjeta-articulo__contenido">
+              <div class="tarjeta-articulo__cabecera">
+                <h3 class="tarjeta-articulo__titulo">León</h3>
+                <span class="tarjeta-articulo__estado tarjeta-articulo__estado--adoptado c-badge">Adoptado</span>
+              </div>
+              <p class="tarjeta-articulo__edad">🐾 2 años</p>
+              <p class="tarjeta-articulo__descripcion">Tímido al principio, hoy muy cariñoso. Ya encontró su familia.</p>
+              <button class="tarjeta-articulo__boton c-btn" type="button" disabled>Adoptar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="historias" id="historias" aria-labelledby="historias-titulo">
+      <header class="seccion__encabezado">
+        <h2 class="seccion__titulo" id="historias-titulo">Historias de amor</h2>
+        <p class="seccion__subtitulo">Conocé los finales felices de nuestros rescates.</p>
+      </header>
+      <article class="historia">
+        <figure class="historia__figura">
+          <img class="historia__imagen c-img" src="img/historias/historia-1.png" alt="Gato negro rescatado, ya en su nuevo hogar" width="480" height="360" loading="lazy">
+          <nav class="historia__navegacion" aria-label="Cambiar foto">
+            <button type="button" data-foto="anterior">‹ Anterior</button>
+            <button type="button" data-foto="siguiente">Siguiente ›</button>
+          </nav>
+        </figure>
+        <div class="historia__contenido">
+          <h3 class="historia__titulo">De estar desnutrido a tener una familia</h3>
+          <p class="historia__texto">Llegó muy flaquito y asustado. Después de meses de cuidados, tratamientos y mucho cariño, hoy tiene un hogar donde lo quieren.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="ayuda" id="ayuda" aria-labelledby="ayuda-titulo">
+      <header class="seccion__encabezado">
+        <h2 class="seccion__titulo" id="ayuda-titulo">Cómo ayudar</h2>
+        <p class="seccion__subtitulo">Cada gesto suma, de la forma que puedas.</p>
+      </header>
+      <div class="ayuda__grid o-content-grid" role="region" aria-label="Formas de ayudar" tabindex="0">
+        <article class="ayuda-item m-cause-item">
+          <span class="c-icon" aria-hidden="true">💛</span>
+          <h3 class="ayuda-item__titulo">Donaciones</h3>
+          <p class="ayuda-item__texto">Tu aporte nos ayuda a cubrir gastos veterinarios, alimento y tratamientos.</p>
+          <a class="ayuda-item__boton c-btn c-btn--bloque" href="https://www.mercadopago.com.ar/subscriptions/checkout?preapproval_plan_id=2c9380847f295dea017f2b52ffba0011" target="_blank" rel="noopener noreferrer">Donar</a>
+        </article>
+        <article class="ayuda-item m-cause-item">
+          <span class="c-icon" aria-hidden="true">🥫</span>
+          <h3 class="ayuda-item__titulo">Alimento e insumos</h3>
+          <p class="ayuda-item__texto">Podés donar alimento, arena, mantas y otros insumos para el hogar.</p>
+          <a class="ayuda-item__boton c-btn c-btn--bloque" href="https://lacasadepedro.com.ar" target="_blank" rel="noopener noreferrer">Colaborar</a>
+        </article>
+        <article class="ayuda-item m-cause-item">
+          <span class="c-icon" aria-hidden="true">📣</span>
+          <h3 class="ayuda-item__titulo">Difusión</h3>
+          <p class="ayuda-item__texto">Compartir es ayudar: difundí a los gatos que buscan familia.</p>
+          <a class="ayuda-item__boton c-btn c-btn--bloque" href="https://www.instagram.com/elhogardelucas" target="_blank" rel="noopener noreferrer">Compartir</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contacto__info">
+        <h2 class="contacto__titulo" id="contacto-titulo">Contacto</h2>
+        <p class="contacto__texto">¿Querés adoptar, colaborar o conocer más sobre El hogar de Lucas? Escribinos.</p>
+        <a class="contacto__enlace" href="https://www.instagram.com/elhogardelucas" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <form class="m-contact-form" id="form-contacto">
+        <label class="m-contact-form__campo">Nombre
+          <input class="c-input" type="text" name="nombre" placeholder="Escribí tu nombre" required autocomplete="name"></label>
+        <label class="m-contact-form__campo">Correo electrónico
+          <input class="c-input" type="email" name="email" placeholder="Escribí tu correo" required autocomplete="email"></label>
+        <label class="m-contact-form__campo">Mensaje
+          <textarea class="c-input m-contact-form__mensaje" name="mensaje" placeholder="Escribí tu mensaje…" required></textarea></label>
+        <button class="c-btn c-btn--bloque" type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer o-footer">
+    <div class="footer__datos">
+      <nav aria-label="Enlaces del pie">
+        <h2 class="footer__titulo">El hogar de Lucas</h2>
+        <ul class="footer__lista">
+          <li><a class="footer__enlace" href="#adopciones">Adopciones</a></li>
+          <li><a class="footer__enlace" href="https://linktr.ee/Elhogardelucas" target="_blank" rel="noopener noreferrer">Tienda</a></li>
+        </ul>
+      </nav>
+      <address class="footer__contacto">
+        <h2 class="footer__titulo">Contacto</h2>
+        <ul class="footer__lista">
+          <li><a class="footer__enlace" href="https://wa.me/5493415698354" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a class="footer__enlace" href="https://www.instagram.com/elhogardelucas" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </address>
+      <p class="footer__copyright">&copy; 2026 El hogar de Lucas. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
